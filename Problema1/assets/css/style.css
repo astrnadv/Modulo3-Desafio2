@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f1f1;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 100vh;
+}
+
+.img{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    transition: border 1s ease;
+}
+
+.borde-rojo{
+    border-color: red;
+}
